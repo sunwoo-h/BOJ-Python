@@ -4,7 +4,7 @@ S = [0]*n
 
 # 삽입정렬 사용
 for i in range(1,n):
-  # 선택할 요소의 정보
+  # 선택할 요소의 
   insert_point = i
   insert_value = A[i]
   for j in range(i-1,-1,-1): #insert_point 이전 정렬 순회
