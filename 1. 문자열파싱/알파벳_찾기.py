@@ -25,4 +25,4 @@ print(' '.join(map(str, arr))) # 리스트라면 이런 식으로 join 써도 �
 
 # # 출력방법 3 : 반복문이용
 # for k in arr:
-#   print(k, end= ' ') # end : print 개행 문자 바꾸기 
+#   print(k, end= ' ') # end : print 개행 문자 바꾸기

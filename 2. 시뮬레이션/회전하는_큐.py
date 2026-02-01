@@ -12,7 +12,7 @@ for target in targets:
     while q[0] != target: # !! 찾을 때까지 계속 돌려야됨 !!
         idx = q.index(target)
         # 왼쪽으로 돌리는 게 빠르면 left rotate
-        if idx <= len(q) // 2:
+        if idx <= len(q) // 2: # 인덱스 번호가 전체 길이 / 2 보다 작은경우
             q.append(q.popleft())
             cnt += 1
         else:

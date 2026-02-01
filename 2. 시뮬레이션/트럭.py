@@ -24,7 +24,7 @@ while trucks: # 트럭 있을 떄까지 반복
     t = trucks.popleft()
     bridge.append(t)
     cur_weight += t
-  else: # 못 올리면 0 넣음 (!!!이 생각이 중요.!!! -> 어차피 시간을 흐르니까)
+  else: # 못 올리면 0 넣음 (!!!이 생각이 중요.!!! -> 어차피 시간을 흐르니까 0 넣으면 됨)
     bridge.append(0)
 
 
